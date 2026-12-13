@@ -1,1 +1,4 @@
 # FinalPortfolioAJ
+
+About This Project
+This portfolio website serves as a showcase of my journey as an Information Science major at Michigan State University, highlighting my data analytics, software development, and hardware prototyping projects. I built the site from scratch using HTML5 and CSS3, structuring the layout and writing the content myself. I utilized Claude (an AI assistant) to help troubleshoot and generate the specific CSS required to crop my professional headshot into a responsive circle. While Claude helped streamline that specific front-end styling challenge, I designed the site's architecture, chose the color scheme, wrote all the written content, and ensured the final code was implemented correctly.
