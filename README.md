@@ -1,4 +1,17 @@
 # FinalPortfolioAJ
+# Amarian Johnson - Portfolio
 
-About This Project
-This portfolio website serves as a showcase of my journey as an Information Science major at Michigan State University, highlighting my data analytics, software development, and hardware prototyping projects. I built the site from scratch using HTML5 and CSS3, structuring the layout and writing the content myself. I utilized Claude (an AI assistant) to help troubleshoot and generate the specific CSS required to crop my professional headshot into a responsive circle. While Claude helped streamline that specific front-end styling challenge, I designed the site's architecture, chose the color scheme, wrote all the written content, and ensured the final code was implemented correctly.
+## What is this site?
+This is my personal portfolio website. It serves as a showcase of my work, highlighting my data analytics, software development, and hardware prototyping projects. It includes detailed case studies of my Power BI dashboard and my high school robotics project, along with my resume background and contact information. 
+
+## Tools Used
+I built this site from scratch using:
+*   **HTML5** for semantic structure and accessibility.
+*   **CSS3** for responsive design, layout styling, and the dark mode theme.
+*   **JavaScript** to add interactivity, including the light/dark mode toggle (which saves to local storage) and the image modal pop-up.
+
+## Live Link
+Check out the live site here: [https://amarian-portfolio.netlify.app/](https://amarian-portfolio.netlify.app/)
+
+## AI Citation
+I used AI to help generate the CSS for my circular headshot and to assist with debugging layout issues.
